@@ -1,0 +1,45 @@
+<div class="modal show d-block" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+
+      <!-- Header -->
+      <div class="modal-header">
+        <h5 class="modal-title text-center w-100">
+          <img src="https://bootdey.com/img/Content/avatar/avatar7.png"
+               class="rounded-circle mb-2" width="60">
+          <br>Login
+        </h5>
+        <button type="button" class="btn-close"></button>
+      </div>
+
+      <!-- Body -->
+      <div class="modal-body">
+        <form (ngSubmit)="login()" [formGroup]="formgroup">
+          <div class="mb-3">
+            <input type="email" class="form-control" formControlName="Email"  placeholder="Email" >
+          </div>
+          <div class="mb-3">
+            <input type="text" class="form-control" formControlName="FullName" placeholder="Full Name">
+          </div>
+          <div class="mb-3" >
+            <input type="text" class="form-control" formControlName="OTP"  placeholder="OTP" >
+          </div>
+
+          <div class="d-grid gap-2">
+            <button type="submit" class="btn btn-primary" [disabled]="formgroup.invalid">Log In</button>
+          </div>
+
+          <div class="d-flex justify-content-between mt-3">
+            <a href="#" (click)="GetOtp()">Send OTP</a>
+          </div>
+        </form>
+      </div>
+
+      <!-- Footer -->
+      <div class="modal-footer">
+        <button class="btn btn-secondary">Cancel</button>
+      </div>
+
+    </div>
+  </div>
+</div>
